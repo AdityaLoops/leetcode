@@ -372,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/AdityaLoops/leetcode/tree/master/0133-clone-graph) |
 | [0672-bulb-switcher-ii](https://github.com/AdityaLoops/leetcode/tree/master/0672-bulb-switcher-ii) |
+| [0684-redundant-connection](https://github.com/AdityaLoops/leetcode/tree/master/0684-redundant-connection) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AdityaLoops/leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AdityaLoops/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AdityaLoops/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/AdityaLoops/leetcode/tree/master/0133-clone-graph) |
 | [0337-house-robber-iii](https://github.com/AdityaLoops/leetcode/tree/master/0337-house-robber-iii) |
 | [0672-bulb-switcher-ii](https://github.com/AdityaLoops/leetcode/tree/master/0672-bulb-switcher-ii) |
+| [0684-redundant-connection](https://github.com/AdityaLoops/leetcode/tree/master/0684-redundant-connection) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AdityaLoops/leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AdityaLoops/leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AdityaLoops/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -469,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/AdityaLoops/leetcode/tree/master/0684-redundant-connection) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AdityaLoops/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Heap (Priority Queue)
 |  |
@@ -498,4 +501,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/AdityaLoops/leetcode/tree/master/0133-clone-graph) |
+| [0684-redundant-connection](https://github.com/AdityaLoops/leetcode/tree/master/0684-redundant-connection) |
 <!---LeetCode Topics End-->
