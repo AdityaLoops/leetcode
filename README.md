@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/AdityaLoops/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0721-accounts-merge](https://github.com/AdityaLoops/leetcode/tree/master/0721-accounts-merge) |
 | [0724-find-pivot-index](https://github.com/AdityaLoops/leetcode/tree/master/0724-find-pivot-index) |
+| [0778-swim-in-rising-water](https://github.com/AdityaLoops/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/AdityaLoops/leetcode/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0835-image-overlap](https://github.com/AdityaLoops/leetcode/tree/master/0835-image-overlap) |
 | [0879-profitable-schemes](https://github.com/AdityaLoops/leetcode/tree/master/0879-profitable-schemes) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/AdityaLoops/leetcode/tree/master/0375-guess-number-higher-or-lower-ii) |
+| [0778-swim-in-rising-water](https://github.com/AdityaLoops/leetcode/tree/master/0778-swim-in-rising-water) |
 | [1510-stone-game-iv](https://github.com/AdityaLoops/leetcode/tree/master/1510-stone-game-iv) |
 | [2029-stone-game-ix](https://github.com/AdityaLoops/leetcode/tree/master/2029-stone-game-ix) |
 ## Game Theory
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/AdityaLoops/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0209-minimum-size-subarray-sum](https://github.com/AdityaLoops/leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0778-swim-in-rising-water](https://github.com/AdityaLoops/leetcode/tree/master/0778-swim-in-rising-water) |
 | [1004-max-consecutive-ones-iii](https://github.com/AdityaLoops/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/AdityaLoops/leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AdityaLoops/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -388,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/AdityaLoops/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/AdityaLoops/leetcode/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/AdityaLoops/leetcode/tree/master/0721-accounts-merge) |
+| [0778-swim-in-rising-water](https://github.com/AdityaLoops/leetcode/tree/master/0778-swim-in-rising-water) |
 | [1202-smallest-string-with-swaps](https://github.com/AdityaLoops/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/AdityaLoops/leetcode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AdityaLoops/leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -396,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/AdityaLoops/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0835-image-overlap](https://github.com/AdityaLoops/leetcode/tree/master/0835-image-overlap) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AdityaLoops/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AdityaLoops/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -424,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/AdityaLoops/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/AdityaLoops/leetcode/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/AdityaLoops/leetcode/tree/master/0721-accounts-merge) |
+| [0778-swim-in-rising-water](https://github.com/AdityaLoops/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/AdityaLoops/leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1202-smallest-string-with-swaps](https://github.com/AdityaLoops/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/AdityaLoops/leetcode/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -494,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0684-redundant-connection](https://github.com/AdityaLoops/leetcode/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/AdityaLoops/leetcode/tree/master/0721-accounts-merge) |
+| [0778-swim-in-rising-water](https://github.com/AdityaLoops/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/AdityaLoops/leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0990-satisfiability-of-equality-equations](https://github.com/AdityaLoops/leetcode/tree/master/0990-satisfiability-of-equality-equations) |
 | [1202-smallest-string-with-swaps](https://github.com/AdityaLoops/leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -502,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/AdityaLoops/leetcode/tree/master/0778-swim-in-rising-water) |
 | [1882-process-tasks-using-servers](https://github.com/AdityaLoops/leetcode/tree/master/1882-process-tasks-using-servers) |
 ## Design
 |  |
@@ -535,4 +543,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/AdityaLoops/leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/AdityaLoops/leetcode/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
