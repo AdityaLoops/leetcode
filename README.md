@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2213-longest-substring-of-one-repeating-character](https://github.com/AdityaLoops/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/AdityaLoops/leetcode/tree/master/2256-minimum-average-difference) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/AdityaLoops/leetcode/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/AdityaLoops/leetcode/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AdityaLoops/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/AdityaLoops/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2762-continuous-subarrays](https://github.com/AdityaLoops/leetcode/tree/master/2762-continuous-subarrays) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2070-most-beautiful-item-for-each-query](https://github.com/AdityaLoops/leetcode/tree/master/2070-most-beautiful-item-for-each-query) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AdityaLoops/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/AdityaLoops/leetcode/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/AdityaLoops/leetcode/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AdityaLoops/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/AdityaLoops/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/AdityaLoops/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -362,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2070-most-beautiful-item-for-each-query](https://github.com/AdityaLoops/leetcode/tree/master/2070-most-beautiful-item-for-each-query) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AdityaLoops/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/AdityaLoops/leetcode/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/AdityaLoops/leetcode/tree/master/2563-count-the-number-of-fair-pairs) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/AdityaLoops/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3934-smallest-unique-subarray](https://github.com/AdityaLoops/leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Binary Tree
@@ -400,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/AdityaLoops/leetcode/tree/master/0567-permutation-in-string) |
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/AdityaLoops/leetcode/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [1898-maximum-number-of-removable-characters](https://github.com/AdityaLoops/leetcode/tree/master/1898-maximum-number-of-removable-characters) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/AdityaLoops/leetcode/tree/master/2563-count-the-number-of-fair-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AdityaLoops/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Linked List
 |  |
