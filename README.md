@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2206-divide-array-into-equal-pairs](https://github.com/AdityaLoops/leetcode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AdityaLoops/leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2405-optimal-partition-of-string](https://github.com/AdityaLoops/leetcode/tree/master/2405-optimal-partition-of-string) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/AdityaLoops/leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2747-count-zero-request-servers](https://github.com/AdityaLoops/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AdityaLoops/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/AdityaLoops/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/AdityaLoops/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AdityaLoops/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AdityaLoops/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/AdityaLoops/leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2747-count-zero-request-servers](https://github.com/AdityaLoops/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2762-continuous-subarrays](https://github.com/AdityaLoops/leetcode/tree/master/2762-continuous-subarrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/AdityaLoops/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AdityaLoops/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2405-optimal-partition-of-string](https://github.com/AdityaLoops/leetcode/tree/master/2405-optimal-partition-of-string) |
 | [2409-count-days-spent-together](https://github.com/AdityaLoops/leetcode/tree/master/2409-count-days-spent-together) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/AdityaLoops/leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/AdityaLoops/leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/AdityaLoops/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AdityaLoops/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
